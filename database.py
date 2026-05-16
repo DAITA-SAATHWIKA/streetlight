@@ -27,7 +27,7 @@ def _db_config() -> Dict[str, Any]:
     Set these in PowerShell before running:
       $env:DB_HOST="localhost"
       $env:DB_USER="root"
-      $env:DB_PASSWORD="sudha"
+      $env:DB_PASSWORD=""
       $env:DB_NAME="streetlight_db"
       $env:DB_PORT="3306"
     """
